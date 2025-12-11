@@ -1,0 +1,7 @@
+# RetroArch download (too large for GitHub)
+retroarch.7z
+7z-installer.exe
+
+# Build outputs (already tracked, but ignore future builds)
+# out/
+
