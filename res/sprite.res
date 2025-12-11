@@ -1,0 +1,12 @@
+SPRITE sega_logo_sprite "sega_logo_spritesheet.png" 13 4 -1 10
+SPRITE catgirl_sprite "Catgirl-sprites-anim.png" 5 7 -1 1
+SPRITE soaker_sprite "soaker.png" 3 3 -1 1
+SPRITE shoot_sprite "shoot.png" 10 7 -1 1
+SPRITE aim_sprite "aim.png" 7 4 -1 1
+SPRITE jump_sprite "jump.png" 8 6 -1 1
+SPRITE dynamic_sprite "dynamic.png" 13 7 -1 1
+SPRITE catg_sprite "catgirl-sprite.png" 5 7 -1 2
+SPRITE squirt_sprite "squirt.png" 1 1 -1 1
+SPRITE squirt2_sprite "squirt2.png" 4 4 -1 1
+SPRITE bgirlb_sprite "bunnygirlb-sprite.png" 4 7 -1 1
+SPRITE bubble_sprite "bubble1.png" 1 1 -1 1
